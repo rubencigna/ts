@@ -9,4 +9,10 @@ public class Tos {
         }
     }
 
+    /**
+     * Test function that outputs "hello"
+     */
+    public static void test() {
+        System.out.println("hello");
+    }
 }
